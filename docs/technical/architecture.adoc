@@ -177,12 +177,12 @@ diesen Anforderungen ergeben, und verweist auf die zugehörigen Entscheidungen.
 |===
 | Anforderung (aus Produktkonzept) | Technische Konsequenz | Entscheidung
 
-| Performanceziel: Seitenladezeit < 2 s
+| Performanceziel: Seitenladezeit < 2 s bei X parallelen Nutzern -> Caching, Load-Balancing, Anfrage-Optimierung
 | Server-Side Rendering für initiales Laden erforderlich;
   statische Assets über CDN ausliefern
 | ADR-002
 
-| DSGVO-Konformität
+| DSGVO-Konformität -> Sicherheit
 | Keine personenbezogenen Daten in Logs; Datensparsamkeit im Datenbankmodell;
   Recht auf Löschung muss implementierbar sein
 | ADR-003, ADR-004
@@ -191,31 +191,31 @@ diesen Anforderungen ergeben, und verweist auf die zugehörigen Entscheidungen.
 | Keine Cloud-only-Dienste; Containerisierung für Portabilität erforderlich
 | ADR-005
 
-| Verfügbarkeit ≥ 99 % während Betriebszeiten
+| Verfügbarkeit ≥ 99 % während Betriebszeiten -> Monitoring, (Event-Management), Nachrichten, Logging, (Workflow)
 | Statusüberwachung und automatischer Neustart über Container-Orchestrierung
 | ADR-005
 
-| [Zugriff auf D+F nur für Berechtigte]
+| [Zugriff auf D+F nur für Berechtigte] -> Sicherheit
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 
-| [Altersverifizierung]
+| [Altersverifizierung] -> Sicherheit
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 
-| [Nutzerdaten, Bestellungen speichern]
+| [Nutzerdaten, Bestellungen, Produktsortiment speichern] -> Persistenz
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 
-| [Barrierefreiheit]
+| [Barrierefreiheit] -> Internationalisierung
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 
-| [Zahlungsabwicklung erforderlich mit mehreren Verfahren (Paypal, ApplePay, GooglePay, Kreditkarte)]
+| [Zahlungsabwicklung erforderlich mit mehreren Verfahren (Paypal, ApplePay, GooglePay, Kreditkarte)] -> Informationsaustausch, Integration externer Dienste
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 
-| [Mail-Versand (Bestellbestätigung, Newsletter/Kampagnen)]
+| [Benachrichtigungs-Versand (Bestellbestätigung, Newsletter/Kampagnen)] -> Nachrichten
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 |===
