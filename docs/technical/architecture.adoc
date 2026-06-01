@@ -195,7 +195,27 @@ diesen Anforderungen ergeben, und verweist auf die zugehörigen Entscheidungen.
 | Statusüberwachung und automatischer Neustart über Container-Orchestrierung
 | ADR-005
 
-| [Anforderung]
+| [Zugriff auf D+F nur für Berechtigte]
+| [Technische Konsequenz]
+| [ADR-Referenz oder —]
+
+| [Altersverifizierung]
+| [Technische Konsequenz]
+| [ADR-Referenz oder —]
+
+| [Nutzerdaten, Bestellungen speichern]
+| [Technische Konsequenz]
+| [ADR-Referenz oder —]
+
+| [Barrierefreiheit]
+| [Technische Konsequenz]
+| [ADR-Referenz oder —]
+
+| [Zahlungsabwicklung erforderlich mit mehreren Verfahren (Paypal, ApplePay, GooglePay, Kreditkarte)]
+| [Technische Konsequenz]
+| [ADR-Referenz oder —]
+
+| [Mail-Versand (Bestellbestätigung, Newsletter/Kampagnen)]
 | [Technische Konsequenz]
 | [ADR-Referenz oder —]
 |===
